@@ -2,6 +2,7 @@
   "name": "express-frontend",
   "version": "0.1.0",
   "private": true,
+  "author": "Lokeshwar <lokeshwarmarri99@gmail.com>",
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build",
